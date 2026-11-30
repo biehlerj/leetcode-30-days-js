@@ -28,8 +28,8 @@ importers:
         specifier: 19.8.4
         version: 19.8.4
       '@nx/workspace':
-        specifier: 24.0.6
-        version: 24.0.6
+        specifier: 24.1.0
+        version: 24.1.0(typescript@5.9.3)
       '@types/jest':
         specifier: ^30.0.0
         version: 30.0.0
